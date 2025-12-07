@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Privacy Policy — Launch Redirector</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 40px auto;
+    line-height: 1.6;
+  }
+  h1, h2 {
+    color: #333;
+  }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy for Launch Redirector — Adobe Launch Environment Switcher</h1>
+
+<p><strong>Last updated:</strong> January 2025</p>
+
+<p>
+Launch Redirector is a Chrome extension designed to help developers and analytics engineers 
+switch Adobe Launch environments, redirect <code>launch-*.js</code> script requests, 
+and import Launch environment configurations for testing and debugging purposes.
+</p>
+
+<h2>Information We Do Not Collect</h2>
+<p>
+This extension does <strong>not</strong> collect, store, transmit, sell, or share any personal data or browsing data.
+It does not collect:
+</p>
+
+<ul>
+  <li>Personally identifiable information</li>
+  <li>Authentication information</li>
+  <li>Financial information</li>
+  <li>Health, demographic, or sensitive information</li>
+  <li>Web history or page content</li>
+  <li>Location data</li>
+  <li>User activity (clicks, keystrokes, scrolls, etc.)</li>
+</ul>
+
+<p>No information is ever transferred off the user’s device.</p>
+
+<h2>What the Extension Stores Locally</h2>
+<p>The extension saves only the following information using <code>chrome.storage</code>:</p>
+
+<ul>
+  <li>User-defined environment mappings (names and URLs)</li>
+  <li>The currently active mapping (if any)</li>
+  <li>Captured Adobe Launch environment metadata associated with the user’s own browsing session</li>
+</ul>
+
+<p>
+All stored data remains <strong>locally on the user’s machine</strong>.  
+None of this information is transmitted to any external server, developer, or third party.
+</p>
+
+<h2>How Permissions Are Used</h2>
+
+<h3>Declarative Net Request</h3>
+<p>
+Used to apply user-defined redirect rules to Adobe Launch script URLs. No page content is inspected.
+</p>
+
+<h3>Host Permissions</h3>
+<p>
+Required solely so redirect rules can match Launch URLs across websites that use Adobe Launch. The extension does not access or read page content.
+</p>
+
+<h3>Scripting Permission</h3>
+<p>
+Used only to detect which <code>launch-*.js</code> file is loaded on the page in order to display the “Original Environment” indicator. No content is collected.
+</p>
+
+<h3>Downloads Permission</h3>
+<p>
+Used only to allow the user to export their mappings to a JSON file on their device.
+</p>
+
+<h3>Storage Permission</h3>
+<p>
+Used only to save user-defined mappings locally. No information leaves the device.
+</p>
+
+<h2>Use of Remote Code</h2>
+<p>
+This extension does <strong>not</strong> use any remote code, remote scripts, external libraries, or dynamic code injection from outside the packaged extension.
+</p>
+
+<h2>Data Sharing</h2>
+<p>
+Launch Redirector does not share or transmit any data to the developer or to third parties.
+No analytics, tracking, logging, fingerprinting, or telemetry is performed.
+</p>
+
+<h2>Changes to This Policy</h2>
+<p>
+If this policy is updated, a new version will be published at the same URL.
+</p>
+
+<h2>Contact</h2>
+<p>
+If you have any questions about this privacy policy, you may contact the developer at:
+<br><br>
+<strong>[Your Email or GitHub Profile]</strong>
+</p>
+
+</body>
+</html>
